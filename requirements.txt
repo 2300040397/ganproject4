@@ -1,0 +1,11 @@
+torch
+numpy
+scipy
+matplotlib
+scikit-learn
+pandas
+pyyaml
+fastapi
+uvicorn
+streamlit
+tqdm
